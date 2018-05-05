@@ -2,5 +2,24 @@ Author: Shanshan Zhang(sz438), Lannie Miao(ym232)
 
 For this project, we built a cleaner robot. It's a robot built with Arduino that can moves around your house and mop the floor for you.
 
-# Design Point of View
+## Design Point of View
 
+We are designing our product by focus on solving - how might we help people who are busy to clean their home in a low cost way?
+
+**User**
+
+Any person who owns or rents an apartment. 
+
+**Need**
+
+To clean the floor for 10-30 minutes every three days.
+
+**Insight**
+
+After a long day work or study, people come back home exhausted and don't have any energy to clean their apartment. They wish there will be a robot that can automatically clean the floor for them. However, the current robot vacuums sold in the market are pricey and not everyone can afford one. There are no easy and affordable solution for them. It's important for users to be able to clean their home with minimum effort.
+
+## Verplank diagram
+
+## paper prototype
+
+## State diagram
