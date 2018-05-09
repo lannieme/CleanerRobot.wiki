@@ -2,6 +2,8 @@
 
 Author: Shanshan Zhang(sz438), Lannie Miao(ym232)
 
+**Demo: [Click here to see video](https://vimeo.com/268723376)**
+
 For this project, we built a cleaner robot. It's a robot built with Arduino that can moves around your house and mop the floor for you. The robot has two modes -- automatic mode that the cleaner robot could clean the floor automatically, and manual mode that user can manipulate the robot with an Android app through bluetooth.
 
 ## Design Point of View
