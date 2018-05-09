@@ -30,3 +30,4 @@ Initial idea was to use compact disc to hold the floor mop. We experimented with
 * Bluetooth sensor HC-05
 * Switch button
 * Wheel
+* Power bank
