@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/cleanerrobot.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/cleanerrobot.png" width="600" />
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/cleanerrobot.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/cleanerrobot.png" width="800" />
 
 Author: Shanshan Zhang(sz438), Lannie Miao(ym232)
 
