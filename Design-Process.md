@@ -49,10 +49,19 @@ After talking to our potential users, we decided to to let our robot have two mo
 
 One is the auto mode, in which it will automatically move around based on the data received from ultrasonic sensor. It will check if the distance forward is less than certain degrees and then check the distance to the right or distance to the left to determine which side to turn or go backwards.
 
-<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/app.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/app.png" width="400" />
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/app.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/app.png" width="200" />
 
 For the manual mode, we built a corresponding android phone app to control it. We set up the connection between the app and the phone using bluetooth sensor HC-05. The signal is not always stable. The app is built using MIT App Inventor, which provides a quick way to build an android app.
 
+When in manual mode, users can control the robot to move forward, backward, right or left. In order to realize this, we assign a signal for each action. Once user performs certain action, the app will send a corresponding ascii number to Arduino's bluetooth receiver. And Arduino will pick it up through serial and perform corresponding actions.
+
+**Bluetooth Logic**
+
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/bluetooth_logic_2.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/bluetooth_logic_2.png" width="500" />
+
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/bluetooth_logic_1.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/bluetooth_logic_1.png" width="500" />
+
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/bluetooth_logic_3.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/bluetooth_logic_3.png" width="500" />
 
 
 ## Decoration
