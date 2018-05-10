@@ -68,6 +68,7 @@ When in manual mode, users can control the robot to move forward, backward, righ
 
 <img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/bluetooth_logic_3.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/bluetooth_logic_3.png" width="500" />
 
+[You can download the .apk app here](https://github.com/lannieme/CleanerRobot/blob/master/code/RobotCleaner_2.apk)
 
 ## Decoration
 <img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/minion-like.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/minion-like.jpg" width="600" />
