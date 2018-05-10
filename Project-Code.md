@@ -1,8 +1,8 @@
 The cleaner robot is built with two components of code. One for Arduino, one for Android phone app.
   
-[See Arduino code file here](https://github.com/lannieme/CleanerRobot/blob/master/code/CleanerRobot.ino)
+* [See Arduino code file here](https://github.com/lannieme/CleanerRobot/blob/master/code/CleanerRobot.ino)
 
-[You can download the .apk app here](https://github.com/lannieme/CleanerRobot/blob/master/code/RobotCleaner_2.apk)
+* [You can download the .apk app here](https://github.com/lannieme/CleanerRobot/blob/master/code/RobotCleaner_2.apk)
 
 # Arduino Code
 
