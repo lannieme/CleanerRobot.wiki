@@ -1,6 +1,7 @@
 # Cleaner Robot Design Process
 * [Components Preparation](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#building-components)
 * [Components Needed](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#components-needed)
+* [Assembly](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#assembly)
 * [Functionality Design](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#functionality-design)
 * [Decoration](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#decoration)
 
