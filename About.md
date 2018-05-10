@@ -41,7 +41,7 @@ After a long day work or study, people come back home exhausted and don't have a
 
 ## Verplank diagram
 
-## paper prototype
+## Paper prototype
 
 ## State diagram
 
