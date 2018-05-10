@@ -1,4 +1,8 @@
 # Cleaner Robot Design Process
+* [Components Preparation](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#building-components)
+* [Components Needed](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#components-needed)
+* [Functionality Design](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#functionality-design)
+* [Decoration](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#decoration)
 
 ## Building components
 
@@ -10,17 +14,17 @@ We tried to 3D print our car chassis. However, it turned out to be not usable. I
 
 ### Motor Driver
 
-<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0726.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0726.JPG" width="400" />
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0726.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0726.JPG" width="300" />
 
-<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_6142.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_6142.JPG" width="400" />
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_6142.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_6142.JPG" width="300" />
 
 We also tried to utilize the resources at Maker Lab to drive our own motors. Therefore, we made our own wires to connect with the motor driver. However, it wasn't working as expected. Therefore, we bought L298N motor shield instead.
 
 ### Mop 
 
-<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0807.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0807.JPG" width="400" />
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0807.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0807.JPG" width="300" />
 
-<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0794.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0794.JPG" width="400" />
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0794.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_0794.JPG" width="300" />
 
 Initial idea was to use compact disc to hold the floor mop. We experimented with different thickness. In the end, We 3D printed a compact disc like object with 2mm thickness which works the best for us. We also tried with different ways of attaching floor mop to the compact disc, including sewing it as indicated in the above image. Since we would like it to be detached easily in case the clothes got dirty, we used fasteners to attach the mop cloth to the 3D printed mop holder.
 
@@ -67,8 +71,8 @@ When in manual mode, users can control the robot to move forward, backward, righ
 ## Decoration
 <img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/minion-like.jpg" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/minion-like.jpg" width="600" />
 
-<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_1662.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_1662.JPG" width="350" />
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_1662.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_1662.JPG" width="300" />
 
-<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_1656.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_1656.JPG" width="350" />
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_1656.JPG" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/IMG_1656.JPG" width="300" />
 
 The idea of turning our cleaner robot into a minion came from our ultrasonic sensor. When the ultrasonic sensor is in work, it just looks like minion's eyes.Therefore, we decided to let our robot to wear minion clothes. The mop will be minion's one hand and there is another hand waving at people at the back as well.
