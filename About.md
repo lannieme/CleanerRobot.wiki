@@ -12,7 +12,15 @@ For this project, we built a cleaner robot. It's a robot built with Arduino that
 * [Paper Prototype](https://github.com/lannieme/CleanerRobot/wiki/About#paper-prototype)
 * [State Diagram](https://github.com/lannieme/CleanerRobot/wiki/About#state-diagram)
 * [Design Process](https://github.com/lannieme/CleanerRobot/wiki/Design-Process)
+  * [Components Preparation](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#building-components)
+  * [Components Needed](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#components-needed)
+  * [Assembly](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#assembly)
+  * [Functionality Design](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#functionality-design)
+  * [Decoration](https://github.com/lannieme/CleanerRobot/wiki/Design-Process#decoration)
+  
 * [Project Code](https://github.com/lannieme/CleanerRobot/wiki/Project-Code)
+  *   [You can download the .apk Android app here](https://github.com/lannieme/CleanerRobot/blob/master/code/RobotCleaner_2.apk)
+  *   [See Arduino code file here](https://github.com/lannieme/CleanerRobot/blob/master/code/CleanerRobot.ino)
 
 
 ## Design Point of View
