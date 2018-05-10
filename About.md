@@ -36,3 +36,5 @@ After a long day work or study, people come back home exhausted and don't have a
 ## paper prototype
 
 ## State diagram
+
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/statediagram.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/statediagram.png" width="800" />
