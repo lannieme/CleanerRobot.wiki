@@ -6,6 +6,15 @@ Author: Shanshan Zhang(sz438), Lannie Miao(ym232)
 [![Alt text](https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/thumbnail.png)](https://vimeo.com/268723376)
 For this project, we built a cleaner robot. It's a robot built with Arduino that can moves around your house and mop the floor for you. The robot has two modes -- automatic mode that the cleaner robot could clean the floor automatically, and manual mode that user can manipulate the robot with an Android app through bluetooth.
 
+# Content
+* [Design Point of View](https://github.com/lannieme/CleanerRobot/wiki/About#design-point-of-view)
+* [Verplank Diagram](https://github.com/lannieme/CleanerRobot/wiki/About#verplank-diagram)
+* [Paper Prototype](https://github.com/lannieme/CleanerRobot/wiki/About#paper-prototype)
+* [State Diagram](https://github.com/lannieme/CleanerRobot/wiki/About#state-diagram)
+* [Design Process](https://github.com/lannieme/CleanerRobot/wiki/Design-Process)
+* [Project Code](https://github.com/lannieme/CleanerRobot/wiki/Project-Code)
+
+
 ## Design Point of View
 
 We are designing our product by focus on solving - how might we help people who are busy to clean their home in a low cost way?
