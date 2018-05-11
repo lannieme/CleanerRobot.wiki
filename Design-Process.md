@@ -40,7 +40,7 @@ Initial idea was to use compact disc to hold the floor mop. We experimented with
 * Ultrasonic Sensor x1
 * Bluetooth sensor HC-05 x1
 * Switch button x1
-* Wheel x2
+* Wheel x3
 * Power bank & batteries x1
 
 ## Assembly
