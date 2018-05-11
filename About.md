@@ -40,7 +40,7 @@ To clean the floor for 10-30 minutes every three days.
 After a long day work or study, people come back home exhausted and don't have any energy to clean their apartment. They wish there will be a robot that can automatically clean the floor for them. However, the current robot vacuums sold in the market are pricey and not everyone can afford one. There are no easy and affordable solution for them. It's important for users to be able to clean their home with minimum effort.
 
 ## Verplank Diagram
-<img src="https://github.com/lannieme/CleanerRobot/blob/master/img/Verplank%20Diagram1.jpg" data-canonical-src="https://github.com/lannieme/CleanerRobot/blob/master/img/Verplank%20Diagram2.jpg" width="800" />
+![Vimage](https://github.com/lannieme/CleanerRobot/blob/master/img/Verplank%20Diagram.png)
 
 ## Paper Prototype
 
