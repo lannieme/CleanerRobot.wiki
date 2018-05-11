@@ -29,6 +29,8 @@ We also tried to utilize the resources at Maker Lab to drive our own motors. The
 
 Initial idea was to use compact disc to hold the floor mop. We experimented with different thickness. In the end, We 3D printed a compact disc like object with 2mm thickness which works the best for us. We also tried with different ways of attaching floor mop to the compact disc, including sewing it as indicated in the above image. Since we would like it to be detached easily in case the clothes got dirty, we used fasteners to attach the mop cloth to the 3D printed mop holder.
 
+[Please find the compact disc 3D printing model here.](https://github.com/lannieme/CleanerRobot/blob/master/code/Tremendous%20Snicket.stl)
+
 ## Components needed
 
 * Chassis
