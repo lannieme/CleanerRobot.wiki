@@ -33,14 +33,15 @@ Initial idea was to use compact disc to hold the floor mop. We experimented with
 
 ## Components needed
 
-* Chassis
-* Motors
-* Motor Driver Shield L298N
-* Ultrasonic Sensor
-* Bluetooth sensor HC-05
-* Switch button
-* Wheel
-* Power bank & batteries
+* Chassis x1
+* Motors x3
+* Servo Motor x1
+* Motor Driver Shield L298N x1
+* Ultrasonic Sensor x1
+* Bluetooth sensor HC-05 x1
+* Switch button x1
+* Wheel x2
+* Power bank & batteries x1
 
 ## Assembly
 
