@@ -43,6 +43,7 @@ After a long day work or study, people come back home exhausted and don't have a
 ![Vimage](https://github.com/lannieme/CleanerRobot/blob/master/img/Verplank%20Diagram.png)
 
 ## Paper Prototype
+![](https://github.com/lannieme/CleanerRobot/blob/master/img/prototype.JPG)
 
 ## State Diagram
 
