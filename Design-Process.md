@@ -42,11 +42,14 @@ Initial idea was to use compact disc to hold the floor mop. We experimented with
 
 ## Assembly
 
+GIF demonstrating our progress:
+<img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/progress.gif" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/progress.gif" width="500" />
+
 <img src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/progress1.png" data-canonical-src="https://raw.githubusercontent.com/lannieme/CleanerRobot/master/img/progress1.png" width="500" />
 
 We first built our initial base with wheels attached to motors and set them as both sides of the chassis. There is another servo motor attached at the front to support the movement of ultrasonic sensor. We then added another motor at the bottom of the ultrasonic sensor. This motor is used to rotate our mop so that it could clean the floor.
 
-In the end, we introduced the bluetooth sensor to connect with our phone app.
+In the end, we introduced the bluetooth to connect with our phone app.
 
 ## Functionality Design
 
